@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer base{
+
+    *{
+        @apply m-0 p-0 box-border;
+    }
+    
+    body{
+        @apply h-lvh bg-gradient-to-br from-cyan-700 to-cyan-950;
+    }
+}
+
