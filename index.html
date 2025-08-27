@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="output.css">
+    <script  src="temp.js" defer></script>
+    <title>Weather App</title>
+</head>
+<body>
+    <div class=" py-20 flex flex-col justify-center items-center">
+        <div class=" search w-150 h-fit py-3 px-4 bg-white
+         text-gray-800 rounded-4xl flex  justify-between">
+            <input type="text" class="text-gray-800 flex-1 w-fit border-transparent outline-none" 
+            placeholder="Search for cityname" spellcheck="false" id="cityname">
+            <button><img src="images/search.png" class="w-4 h-5 fill-amber-50 " for="cityname"></button>
+        </div> 
+        <div class="weather flex-col justify-center ">
+            <img class="mx-auto weathericon"src="images/rain.png">
+            <h1 class="Temp w-fit mx-auto text-white text-5xl mb-4">22°c</h1>
+            <h2 class="City w-fit mx-auto text-white text-5xl">India</h2>
+            <div class="weather_details flex flex-row justify-between py-5 gap-30 items-center ">
+                <div>
+                    <div class="flex gap-5">
+                    <img class="mx-auto w-10 h-10"src="images/humidity.png">
+                    <div >
+                    <p class="Humidity w-fit mx-auto text-xs text-white">50%</p>
+                    <p class="w-fit mx-auto text-white">Humidity</p>
+                    </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="flex gap-5">
+                    <img class="mx-auto w-10 h-10"src="images/wind.png">
+                    <div >
+                    <p class=" Wind w-fit mx-auto text-xs text-white">3 Km/hr</p>
+                    <p class="w-fit mx-auto text-white">Wind Speed</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
